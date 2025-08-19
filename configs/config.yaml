@@ -1,0 +1,17 @@
+# Required to configure
+server:
+  port: 7073
+  environment: production
+  serveClient: true
+  grpcPort: 7500
+  serveServer: true
+
+# Required to configure
+database:
+  type: mysql
+  host: localhost
+  port: 3306
+  user: root
+  databaseName: test
+  password: password2x
+
